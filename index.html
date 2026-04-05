@@ -27,6 +27,7 @@
       color: white;
       cursor: pointer;
       transition: 0.3s;
+      margin-top: 15px;
     }
 
     button:hover {
@@ -42,6 +43,14 @@
       border-radius: 20px;
       width: 300px;
       box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease;
+    }
+
+    .extra {
+      display: none;
+      margin-top: 15px;
+      color: #ff4d6d;
+      font-weight: bold;
       animation: fadeIn 1s ease;
     }
 
@@ -68,25 +77,35 @@
     <div class="card" id="card">
       <h2>Para mi princesa 💖</h2>
       <p>
-        Te invito a tener una cita especial, llena de amor y momentos juntos  
+        Te invito a tener una cita especial, llena de amor y momentos juntos
         que seamos solo nosotros disfrutando, sin prisas, sin ruido, solo tú y yo
       </p>
 
       <p>
-        Hace tiempo que no tenemos una cita así, de esas que se quedan en el alma  
+        Hace tiempo que no tenemos una cita así, de esas que se quedan en el alma
         y quiero volver a mirarte como si el mundo se detuviera solo para nosotros
       </p>
 
       <p>
-        Quiero escucharte, reír contigo, y demosatrate lo mucho que significas para mí amor   
+        Quiero escucharte, reír contigo, y demostrarte lo mucho que significas para mí amor
         porque contigo, hasta lo sencillo se vuelve eterno 💫
       </p>
+
+      <button onclick="aceptar()">¿Aceptas? 💖</button>
+
+      <div class="extra" id="respuesta">
+        Sabía que dirías que sí… ahora solo queda hacer de mañana un recuerdo hermoso 💕
+      </div>
     </div>
   </div>
 
   <script>
     function mostrarInvitacion() {
       document.getElementById("card").style.display = "block";
+    }
+
+    function aceptar() {
+      document.getElementById("respuesta").style.display = "block";
     }
   </script>
 
